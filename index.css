@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Custom global styles */
+body {
+  background-color: #f3f4f6; /* equivalent to bg-gray-100 */
+  color: #111827; /* equivalent to text-gray-900 */
+  font-family: system-ui, sans-serif;
+}
